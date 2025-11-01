@@ -1,0 +1,96 @@
+{
+  "known_commands": [
+    "tell me a joke",
+    "teach fav animal::My Favorite animal is Cat \ud83d\udc08\u200d",
+    "what is your fav animal??",
+    "tell me time",
+    "tell me date",
+    "motivate me by quote"
+  ],
+  "unknown_commands": [
+    "what is your fav animal??",
+    "motivate me by a qoute"
+  ],
+  "activity_log": [
+    {
+      "timestamp": "2025-11-01T19:03:30.216039",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:03:30.214037",
+      "function": "process_command",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:03:45.138845",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:03:45.137120",
+      "function": "process_command",
+      "duration_s": 0.01
+    },
+    {
+      "timestamp": "2025-11-01T19:04:23.623307",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:23.623307",
+      "function": "process_command",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:35.819871",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:35.818865",
+      "function": "process_command",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:45.305331",
+      "function": "save_memory",
+      "duration_s": 0.04
+    },
+    {
+      "timestamp": "2025-11-01T19:04:45.303333",
+      "function": "process_command",
+      "duration_s": 0.04
+    },
+    {
+      "timestamp": "2025-11-01T19:04:49.993562",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:49.991562",
+      "function": "process_command",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:59.941639",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:04:59.940632",
+      "function": "process_command",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:05:10.746266",
+      "function": "save_memory",
+      "duration_s": 0.0
+    },
+    {
+      "timestamp": "2025-11-01T19:05:10.744269",
+      "function": "process_command",
+      "duration_s": 0.0
+    }
+  ]
+}
